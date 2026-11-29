@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+<title id="title">Vehicle output decline: orders and upstream metals exposure</title>
+<desc id="desc">Modeled losses through fabricated metal products and machinery. Values in millions of dollars for a 100 million dollar decline in US vehicle output. The two panels have separate scales.</desc>
+<rect width="960" height="420" fill="white"/><g font-family="Segoe UI,Arial,sans-serif" fill="#203044">
+<text x="30" y="39" font-size="25" font-weight="bold">How a vehicle output decline reaches primary metals</text>
+<text x="30" y="67" font-size="15">$100 million decline in US vehicle output | Modeled losses, USD millions</text>
+<rect x="30" y="86" width="16" height="12" fill="#08796E"/><text x="53" y="98" font-size="14">Fabricated metal products</text>
+<rect x="244" y="86" width="16" height="12" fill="#535B99"/><text x="267" y="98" font-size="14">Machinery</text>
+<text x='30' y='137' font-size='17' font-weight='bold'>Orders lost by each industry</text>
+<line x1='80' y1='152' x2='80' y2='313' stroke='#DFE5E9'/>
+<text x='80' y='333' font-size='13' text-anchor='middle'>0</text>
+<line x1='180' y1='152' x2='180' y2='313' stroke='#DFE5E9'/>
+<text x='180' y='333' font-size='13' text-anchor='middle'>2</text>
+<line x1='280' y1='152' x2='280' y2='313' stroke='#DFE5E9'/>
+<text x='280' y='333' font-size='13' text-anchor='middle'>4</text>
+<line x1='380' y1='152' x2='380' y2='313' stroke='#DFE5E9'/>
+<text x='380' y='333' font-size='13' text-anchor='middle'>6</text>
+<text x='30' y='191' font-size='15'>2017</text>
+<rect x='80' y='173' width='240.63' height='17' fill='#08796E'/>
+<text x='326.63' y='187' font-size='13'>4.813</text>
+<rect x='80' y='197' width='267.26' height='17' fill='#535B99'/>
+<text x='353.26' y='211' font-size='13'>5.345</text>
+<text x='30' y='273' font-size='15'>2019</text>
+<rect x='80' y='255' width='246.4' height='17' fill='#08796E'/>
+<text x='332.4' y='269' font-size='13'>4.928</text>
+<rect x='80' y='279' width='294.17' height='17' fill='#535B99'/>
+<text x='380.17' y='293' font-size='13'>5.883</text>
+<text x='500' y='137' font-size='17' font-weight='bold'>Primary-metals purchases lost upstream</text>
+<line x1='550' y1='152' x2='550' y2='313' stroke='#DFE5E9'/>
+<text x='550' y='333' font-size='13' text-anchor='middle'>0</text>
+<line x1='650' y1='152' x2='650' y2='313' stroke='#DFE5E9'/>
+<text x='650' y='333' font-size='13' text-anchor='middle'>0.25</text>
+<line x1='750' y1='152' x2='750' y2='313' stroke='#DFE5E9'/>
+<text x='750' y='333' font-size='13' text-anchor='middle'>0.5</text>
+<line x1='850' y1='152' x2='850' y2='313' stroke='#DFE5E9'/>
+<text x='850' y='333' font-size='13' text-anchor='middle'>0.75</text>
+<text x='500' y='191' font-size='15'>2017</text>
+<rect x='550' y='173' width='264.5' height='17' fill='#08796E'/>
+<text x='820.5' y='187' font-size='13'>0.661</text>
+<rect x='550' y='197' width='119.54' height='17' fill='#535B99'/>
+<text x='675.54' y='211' font-size='13'>0.299</text>
+<text x='500' y='273' font-size='15'>2019</text>
+<rect x='550' y='255' width='270.4' height='17' fill='#08796E'/>
+<text x='826.4' y='269' font-size='13'>0.676</text>
+<rect x='550' y='279' width='124.22' height='17' fill='#535B99'/>
+<text x='680.22' y='293' font-size='13'>0.311</text>
+<text x="30" y="369" font-size="13">Each panel uses its own scale. Bars show loss magnitudes. Upstream exposure covers the two selected indirect paths.</text>
+<text x="30" y="394" font-size="13">Source: US Bureau of Economic Analysis supply and use tables, 2017 and 2019. Calculations from Step 11.</text>
+</g></svg>
