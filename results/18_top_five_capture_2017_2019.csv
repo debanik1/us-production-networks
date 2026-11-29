@@ -1,0 +1,3 @@
+﻿"Year","Vehicle_output_decline_USD_m","BEA_purchases_USD_m","Numeric_purchase_sum_USD_m","Reconciliation_residual_USD_m","Numeric_purchase_rows","Blank_or_marked_purchase_rows","Positive_spending_inputs","Matched_paths","Matched_spending_pct","Matched_second_round_metals_loss_USD_m","Top5_by_spending_capture_pct","Top5_by_metals_capture_pct","Gap_percentage_points"
+"2017","100","438047","438047","0","49","24","48","38","97.35","3.805201","97.59","98.45","0.87"
+"2019","100","488464","488462","2","49","24","49","39","96.59","3.861146","97.69","98.41","0.72"
